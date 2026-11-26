@@ -135,6 +135,38 @@
       - savory
       notes: Histamine accumulates rapidly in refrigerated cooked meat; freeze immediately
       cost_per_kg: 8.0
+    - name: Processed meats
+      status: avoid
+      attributes:
+      - cured
+      - savory
+      - high-histamine
+      notes: Sausages, hot dogs, deli meats, cold cuts, processed patties, nuggets; high in biogenic amines and curing additives
+      cost_per_kg: 14.0
+    - name: Sausage & bratwurst
+      status: avoid
+      attributes:
+      - cured
+      - savory
+      - high-histamine
+      notes: Pork, beef, or poultry sausage, bratwurst, chorizo, pepperoni; cured or fermented with high histamine levels
+      cost_per_kg: 12.0
+    - name: Bacon & pancetta
+      status: avoid
+      attributes:
+      - cured
+      - savory
+      - high-histamine
+      notes: Smoked or cured pork, turkey bacon, pancetta
+      cost_per_kg: 16.0
+    - name: Hot dogs & frankfurters
+      status: avoid
+      attributes:
+      - cured
+      - savory
+      - high-histamine
+      notes: Processed meat links with nitrates, curing agents, and flavor enhancers
+      cost_per_kg: 10.0
     - name: Cured, smoked, or deli meats
       status: avoid
       attributes:

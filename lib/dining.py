@@ -10,7 +10,10 @@ from typing import Any
 
 # High-risk / AVOID triggers based on SIGHI food compatibility guidelines
 AVOID_PATTERNS = [
-    (r"\b(bacon|pepperoni|salami|prosciutto|ham|sausage|pastrami|cured|smoked|hot\s*dog|frankfurter|chorizo)\b", "Cured or smoked meat"),
+    (
+        r"\b(bacon|pepperoni|salami|prosciutto|ham|sausage(s)?|pastrami|cured|smoked|hot\s*dogs?|frankfurters?|chorizo|processed\s*meats?|deli\s*meats?|cold\s*cuts?|bologna|spam|bratwurst|pancetta|mortadella|kielbasa|andouille)\b",
+        "Processed or cured meat (high histamine)",
+    ),
     (r"\b(parmesan|cheddar|romano|blue\s*cheese|bleu|feta|swiss|provolone|gouda|asiago|brie|camembert|aged\s*cheese)\b", "Aged cheese (high histamine)"),
     (r"\b(balsamic|vinegar|vinaigrette|pickles?|pickled|sauerkraut|kimchi|relish|olives?)\b", "Vinegar / fermented food"),
     (r"\b(soy\s*sauce|tamari|miso|teriyaki|worcestershire|shoyu)\b", "Fermented soy / condiment"),
@@ -23,6 +26,10 @@ AVOID_PATTERNS = [
 
 # Moderate-risk / CAUTION triggers based on SIGHI food compatibility guidelines
 CAUTION_PATTERNS = [
+    (
+        r"\b(chicken|turkey|beef|pork|lamb|steak|meatballs?|patty|patties|burger(s)?|veal|roast\s*beef|rotisserie|poultry|meats?|fish|salmon|cod|tilapia|halibut|pollock|flounder|duck|brisket|gyro|ribs?|wings?|thighs?|drumsticks?|pork\s*belly|hamburger|carnitas)\b",
+        "Meat / poultry / fish (Unknown freshness in campus dining - may accumulate histamine on steam tables)",
+    ),
     (r"\b(mushroom|shiitake|portobell?o|cremini|button\s*mushroom)\b", "Mushrooms (moderate histamine)"),
     (r"\b(bbq|barbecue)\b", "BBQ sauce / slow-cooked"),
     (r"\b(citrus|lemon|lime|orange|grapefruit|tangerine|clementine)\b", "Citrus (histamine liberator)"),
