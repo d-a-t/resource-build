@@ -163,15 +163,15 @@ def render_gt_header(current_page: str = "") -> None:
     """Render the accessible Georgia Tech Yellow Jacket masthead banner."""
     inject_gt_accessibility_css()
     st.markdown(
-        """
-        <header role="banner" class="gt-masthead" aria-label="Georgia Tech Student Toolkit Header">
-            <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">
-                <div>
-                    <h1 class="gt-masthead-title">
-                        Georgia Tech Low-Histamine & Dining Toolkit
-                    </h1>
-        </header>
-        """,
+        '<header role="banner" class="gt-masthead" aria-label="Georgia Tech Student Toolkit Header">'
+        '<div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;">'
+        '<div>'
+        '<h1 class="gt-masthead-title">'
+        'Georgia Tech Low-Histamine &amp; Dining Toolkit'
+        '</h1>'
+        '</div>'
+        '</div>'
+        '</header>',
         unsafe_allow_html=True,
     )
 

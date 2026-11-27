@@ -20,6 +20,7 @@ from ui import (
     page_cheap,
     page_checklists,
     page_credits,
+    page_credits_obj,
     page_dining,
     page_experimental_replacer,
     page_food,
@@ -40,8 +41,6 @@ st.set_page_config(
     layout="wide",
     initial_sidebar_state="expanded",
 )
-
-page_credits_obj = st.Page(page_credits, title="Credits", icon="🙏", url_path="credits")
 
 # Georgia Tech Student Navigation Sidebar & Accessibility Hub
 with st.sidebar:

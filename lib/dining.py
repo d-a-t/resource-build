@@ -40,6 +40,7 @@ CAUTION_PATTERNS = [
     (r"\b(sour\s*cream|yogurt|buttermilk|kefir)\b", "Cultured dairy"),
     (r"\b(coffee|espresso|caffeine|black\s*tea|green\s*tea|matcha)\b", "Caffeinated beverage / tea"),
     (r"\b(cracked\s*wheat|bread|bun|roll|crust|bagel|tortilla|pita)\b", "Commercial yeast-baked bread / gluten"),
+    (r"\bblack\s*pepper\b", "Spice; tolerated in low amounts, use sparingly"),
 ]
 
 # Available campus dining hall endpoints

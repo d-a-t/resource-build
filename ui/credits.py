@@ -11,3 +11,6 @@ def page_credits() -> None:
     render_gt_header("credits")
     st.title("Credits & Acknowledgments")
     md("credits.md")
+
+
+page_credits_obj = st.Page(page_credits, title="Credits", icon="🙏", url_path="credits")

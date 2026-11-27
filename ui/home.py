@@ -4,6 +4,7 @@ from __future__ import annotations
 import streamlit as st
 
 from ui.common import TITLE, disclaimer, md, render_gt_header
+from ui.credits import page_credits_obj
 
 
 def page_home() -> None:
@@ -85,4 +86,5 @@ def page_home() -> None:
         "For accommodation inquiries or to report accessibility barriers, contact Georgia Tech's "
         "**Office of Disability Services** (Smithgall Student Services Building, Suite 220)."
     )
+    st.page_link(page_credits_obj, label="View Credits & Open Source Acknowledgments", icon="🙏")
 
