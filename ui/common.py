@@ -170,9 +170,6 @@ def render_gt_header(current_page: str = "") -> None:
                     <h1 class="gt-masthead-title">
                         Georgia Tech Low-Histamine & Dining Toolkit
                     </h1>
-
-                </div>
-            </div>
         </header>
         """,
         unsafe_allow_html=True,

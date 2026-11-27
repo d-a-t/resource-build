@@ -85,5 +85,4 @@ def page_home() -> None:
         "For accommodation inquiries or to report accessibility barriers, contact Georgia Tech's "
         "**Office of Disability Services** (Smithgall Student Services Building, Suite 220)."
     )
-    st.page_link("credits", label="View Credits & Open Source Acknowledgments", icon="🙏")
 
