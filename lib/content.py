@@ -260,6 +260,7 @@ def get_all_food_items(data: list[dict] | None = None) -> list[dict]:
                         "status": item.get("status", "safer").lower(),
                         "attributes": list(item.get("attributes", [])),
                         "notes": item.get("notes", ""),
+                        "dining_keywords": list(item.get("dining_keywords", [])),
                         "cost_per_kg": cost_kg,
                         "cost_per_lb": cost_per_kg_to_cost_per_lb(cost_kg),
                     }
@@ -276,6 +277,7 @@ def get_all_food_items(data: list[dict] | None = None) -> list[dict]:
                                 "status": status,
                                 "attributes": list(entry.get("attributes", [])),
                                 "notes": entry.get("notes", ""),
+                                "dining_keywords": list(entry.get("dining_keywords", [])),
                                 "cost_per_kg": cost_kg,
                                 "cost_per_lb": cost_per_kg_to_cost_per_lb(cost_kg),
                             }

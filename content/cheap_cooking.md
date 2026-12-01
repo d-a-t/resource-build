@@ -8,7 +8,9 @@
 ---
 
 ## Atlanta grocery transit for Georgia Tech students
-
+- **Lidl at West Midtown/Home Park (1090 Northside Dr NW):**
+  - **Transit:** Walkable distance from West Campus (approx. 10–12 minute walk north on 9th Street)
+  - **Best For:** General cheap groceries/food, and standard fresh baked goods.
 - **Publix at Atlantic Station (1380 Atlantic Dr NW):**
   - **Transit:** Board the **Georgia Tech Stinger Gold Route** (free for students with BuzzCard) from the Transit Hub or Ferst Dr; get off right at Atlantic Station.
   - **Best For:** Consistent fresh chicken breasts, whole produce, and standard pantry staples.

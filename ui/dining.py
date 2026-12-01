@@ -29,9 +29,12 @@ def page_dining() -> None:
     with tab_menu:
         st.write(
             "Analyze live daily dining hall menus from **techdining.nutrislice.com** against histamine intolerance risk. "
-            "The analyzer inspects dish names, descriptions, and full recipe ingredient lists to flag high-histamine ingredients, "
-            "fermented items, aged cheeses, cured meats, and histamine liberators."
+            "The analyzer inspects dish names, descriptions, and full recipe ingredient lists to flag high-histamine ingredients."
         )
+        st.write(
+            "This is a guideline, make sure to double check ingredients and preparation methods."
+        )
+
 
         st.markdown("#### 🏛️ Campus Dining Locations")
         st.caption(

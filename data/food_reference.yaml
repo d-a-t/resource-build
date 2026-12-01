@@ -110,6 +110,11 @@
       - fish
       - high-histamine
       notes: Tuna, sardines, mackerel, etc.
+      dining_keywords:
+      - tuna
+      - sardines?
+      - mackerel
+      - anchov(y|ies)
       cost_per_kg: 11.0
     - name: Smoked fish
       status: avoid
@@ -126,6 +131,16 @@
       - histamine-liberator
       - high-histamine
       notes: Shrimp, crab, lobster, mussels, oysters, clams
+      dining_keywords:
+      - shellfish
+      - shrimp
+      - crab
+      - lobster
+      - mussels?
+      - oysters?
+      - clams?
+      - calamari
+      - squid
       cost_per_kg: 24.0
   - name: Processed & Leftover Meats
     items:
@@ -142,6 +157,22 @@
       - savory
       - high-histamine
       notes: Sausages, hot dogs, deli meats, cold cuts, processed patties, nuggets; high in biogenic amines and curing additives
+      dining_keywords:
+      - processed\s*meats?
+      - deli\s*meats?
+      - cold\s*cuts?
+      - bologna
+      - spam
+      - salami
+      - pepperoni
+      - prosciutto
+      - ham
+      - pastrami
+      - cured
+      - smoked
+      - mortadella
+      - kielbasa
+      - andouille
       cost_per_kg: 14.0
     - name: Sausage & bratwurst
       status: avoid
@@ -283,6 +314,43 @@
       - pungent
       - high-histamine
       notes: Cheddar, parmesan, blue cheese, gouda, swiss; high histamine from microbial aging
+      dining_keywords:
+      - parmesan
+      - parmigiano
+      - grana\s*padano
+      - cheddar
+      - romano
+      - pecorino
+      - blue\s*cheese
+      - bleu
+      - gorgonzola
+      - roquefort
+      - stilton
+      - feta
+      - swiss
+      - emmental(er)?
+      - provolone
+      - gouda
+      - edam
+      - asiago
+      - brie
+      - camembert
+      - monterey\s*jack
+      - pepper\s*jack
+      - colby(\s*jack)?
+      - gruy[eè]re
+      - manchego
+      - fontina
+      - havarti
+      - muenster
+      - jarlsberg
+      - comt[eé]
+      - taleggio
+      - american\s*cheese
+      - processed\s*cheese
+      - cheese\s*sauce
+      - queso
+      - aged\s*cheese
       cost_per_kg: 18.0
     - name: Kefir
       status: avoid
@@ -718,6 +786,13 @@
       - high-histamine
       - histamine-liberator
       notes: Very high in histamine and acts as a histamine liberator
+      dining_keywords:
+      - tomato(es)?
+      - marinara
+      - salsa
+      - pizza\s*sauce
+      - tomato\s*paste
+      - sundried\s*tomato
       cost_per_kg: 3.5
     - name: Eggplant
       status: avoid
@@ -726,6 +801,9 @@
       - savory
       - high-histamine
       notes: Naturally high in histamine
+      dining_keywords:
+      - eggplant
+      - aubergine
       cost_per_kg: 4.5
     - name: Avocado
       status: avoid
@@ -733,6 +811,9 @@
       - fat
       - high-histamine
       notes: High in histamine and tyramine
+      dining_keywords:
+      - avocado
+      - guacamole
       cost_per_kg: 7.5
   - name: Legumes & Fungi
     items:
@@ -1630,6 +1711,10 @@
       - tart
       - high-histamine
       notes: Fermented product; red/white wine, cider, and balsamic vinegars are very high histamine
+      dining_keywords:
+      - balsamic
+      - vinegar
+      - vinaigrette
       cost_per_kg: 3.0
     - name: Soy sauce
       status: avoid
@@ -1638,6 +1723,13 @@
       - savory
       - high-histamine
       notes: Fermented soy and wheat, extremely high in histamine and glutamate
+      dining_keywords:
+      - soy\s*sauce
+      - tamari
+      - miso
+      - teriyaki
+      - worcestershire
+      - shoyu
       cost_per_kg: 4.0
     - name: Store-bought broth and bouillon
       status: avoid
@@ -1645,6 +1737,12 @@
       - savory
       - high-histamine
       notes: Long-simmered bone/meat broths extract massive histamine; bouillon cubes contain yeast extract
+      dining_keywords:
+      - yeast\s*extract
+      - autolyzed
+      - hydrolyzed\s*protein
+      - monosodium\s*glutamate
+      - msg
       cost_per_kg: 4.0
     - name: Ketchup
       status: avoid
