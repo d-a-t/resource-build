@@ -25,8 +25,7 @@ def page_food() -> None:
     st.title("Food Compatibility & Ingredient Reference")
     st.write(
         "Each column has a text label and distinct color badge. "
-        "Lists vary by source and by person. This is a starting point "
-        "*[VERIFY every row against the SIGHI food compatibility list]*. "
+        "Lists vary by source and by person."
         "Freshness matters as much as the food itself."
     )
 

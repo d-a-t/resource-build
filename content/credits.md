@@ -6,7 +6,7 @@ This toolkit was developed as a student-centered digital health and accessibilit
 
 ### AI Usage
 
-AI has been used in assitance with this project, specficially **Gemini** for guiding the site to conform with the **Web Content Accessibility Guidelines (WCAG) 2.1 Level AAA** and **ADA Title II / Section 508**, and creating the scraper to pull food data from Tech Dining Nutrislice API.
+AI has been used in assitance with this project, specficially **Gemini** for guiding the site to conform with the **Web Content Accessibility Guidelines (WCAG) 2.1 Level AAA** and **ADA Title II / Section 508**, creating the scraper to pull food data from Tech Dining Nutrislice API, and parsing foods/ingredients from the SIGHI food compatibility list into the food reference list. 
 
 ---
 
