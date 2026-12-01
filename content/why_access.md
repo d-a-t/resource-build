@@ -4,7 +4,7 @@ The recognized clinical management strategy is a targeted low-histamine diet. Be
 
 ### The Social Model of Disability in Georgia Tech Campus Life
 
-While histamine intolerance is not classified as an IgE-mediated food allergy, it constitutes a chronic, fluctuating functional impairment. Under the **social model of disability** (Oliver, 1990; Shakespeare, 2006), disability is produced not merely by physiological pathology, but by the structural design of physical, institutional, and social environments that fail to accommodate diverse bodily needs.
+While histamine intolerance is not classified as an IgE-mediated food allergy, it constitutes a chronic, changing functional impairment. Under the **social model of disability** (Oliver, 1990; Shakespeare, 2006), disability is produced not just by physiological pathology, but by the structural design of physical, institutional, and social environments that fail to accommodate diverse bodily needs.
 
 On the Georgia Tech campus, these environmental access barriers manifest daily:
 

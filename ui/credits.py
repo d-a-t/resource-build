@@ -13,4 +13,4 @@ def page_credits() -> None:
     md("credits.md")
 
 
-page_credits_obj = st.Page(page_credits, title="Credits", icon="🙏", url_path="credits")
+page_credits_obj = st.Page(page_credits, title="Credits", icon="©️", url_path="credits")

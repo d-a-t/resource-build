@@ -14,7 +14,10 @@ AVOID_PATTERNS = [
         r"\b(bacon|pepperoni|salami|prosciutto|ham|sausage(s)?|pastrami|cured|smoked|hot\s*dogs?|frankfurters?|chorizo|processed\s*meats?|deli\s*meats?|cold\s*cuts?|bologna|spam|bratwurst|pancetta|mortadella|kielbasa|andouille)\b",
         "Processed or cured meat (high histamine)",
     ),
-    (r"\b(parmesan|cheddar|romano|blue\s*cheese|bleu|feta|swiss|provolone|gouda|asiago|brie|camembert|aged\s*cheese)\b", "Aged cheese (high histamine)"),
+    (
+        r"\b(parmesan|parmigiano|grana\s*padano|cheddar|romano|pecorino|blue\s*cheese|bleu|gorgonzola|roquefort|stilton|feta|swiss|emmental(er)?|provolone|gouda|edam|asiago|brie|camembert|monterey\s*jack|pepper\s*jack|colby(\s*jack)?|gruy[eè]re|manchego|fontina|havarti|muenster|jarlsberg|comt[eé]|taleggio|american\s*cheese|processed\s*cheese|cheese\s*sauce|queso|aged\s*cheese)\b",
+        "Aged or processed cheese (high histamine)",
+    ),
     (r"\b(balsamic|vinegar|vinaigrette|pickles?|pickled|sauerkraut|kimchi|relish|olives?)\b", "Vinegar / fermented food"),
     (r"\b(soy\s*sauce|tamari|miso|teriyaki|worcestershire|shoyu)\b", "Fermented soy / condiment"),
     (r"\b(tomato(es)?|marinara|ketchup|salsa|pizza\s*sauce|tomato\s*paste|sundried\s*tomato)\b", "Tomato (histamine liberator / high histamine)"),
@@ -37,7 +40,7 @@ CAUTION_PATTERNS = [
     (r"\b(egg\s*white|mayonnaise|mayo|aioli)\b", "Egg white / mayonnaise"),
     (r"\b(peanut|almond|walnut|cashew|pecan|pistachio|sunflower\s*seed)\b", "Nuts / seeds"),
     (r"\b(beans?|lentils?|chickpeas?|garbanzo|hummus|edamame|tofu|soy\s*milk)\b", "Legumes / pulses / soy"),
-    (r"\b(sour\s*cream|yogurt|buttermilk|kefir)\b", "Cultured dairy"),
+    (r"\b(sour\s*cream|yogurt|buttermilk|kefir|cheese\s*cultures?)\b", "Cultured dairy / cheese"),
     (r"\b(coffee|espresso|caffeine|black\s*tea|green\s*tea|matcha)\b", "Caffeinated beverage / tea"),
     (r"\b(cracked\s*wheat|bread|bun|roll|crust|bagel|tortilla|pita)\b", "Commercial yeast-baked bread / gluten"),
     (r"\bblack\s*pepper\b", "Spice; tolerated in low amounts, use sparingly"),
@@ -123,8 +126,7 @@ def analyze_histamine_risk(name: str, ingredients: str = "", description: str = 
 
     avoid_reasons = []
     for pat, label in AVOID_PATTERNS:
-        match = re.search(pat, haystack, re.IGNORECASE)
-        if match:
+        for match in re.finditer(pat, haystack, re.IGNORECASE):
             # Avoid duplicate labels
             reason = f"{match.group(0).title()} ({label})"
             if reason not in avoid_reasons:
@@ -140,8 +142,7 @@ def analyze_histamine_risk(name: str, ingredients: str = "", description: str = 
 
     caution_reasons = []
     for pat, label in CAUTION_PATTERNS:
-        match = re.search(pat, haystack, re.IGNORECASE)
-        if match:
+        for match in re.finditer(pat, haystack, re.IGNORECASE):
             reason = f"{match.group(0).title()} ({label})"
             if reason not in caution_reasons:
                 caution_reasons.append(reason)

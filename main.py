@@ -84,8 +84,8 @@ pages = [
     st.Page(page_dining, title="Campus Dining", icon="🍽️", url_path="dining"),
     st.Page(page_cheap, title="Cheap Cooking", icon="🍳", url_path="cheap-cooking"),
     st.Page(page_recipes, title="Recipes", icon="🥣", url_path="recipes"),
-    st.Page(page_plan, title="Meal Plan", icon="📅", url_path="meal-plan"),
-    st.Page(page_checklists, title="Checklists & Script", icon="✅", url_path="checklists"),
+    ##st.Page(page_plan, title="Meal Plan", icon="📅", url_path="meal-plan"),
+    ##st.Page(page_checklists, title="Checklists & Script", icon="✅", url_path="checklists"),
     st.Page(page_resources, title="Resources", icon="📚", url_path="resources"),
     page_credits_obj,
 ]

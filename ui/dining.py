@@ -77,11 +77,11 @@ def page_dining() -> None:
         meal_idx = meal_options.index(parsed["menu_type"]) if parsed["menu_type"] in meal_options else 0
         chosen_meal = c1.selectbox("Meal Period", meal_options, index=meal_idx, key="dining_meal_select")
 
-        # Parse date from URL or default to 2026-11-17
+        # Parse date from URL or default to today/tomorrow
         try:
             default_date_val = datetime.date.fromisoformat(parsed["date"])
         except (ValueError, TypeError):
-            default_date_val = datetime.date(2026, 11, 17)
+            default_date_val = datetime.date.today() + datetime.timedelta(days=1)  # Default to tomorrow if no valid date in URL
 
         # Sync date picker if URL input changed the date
         if st.session_state.get("_last_parsed_url_date") != parsed["date"]:
